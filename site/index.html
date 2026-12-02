@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAZZY — Elevated Everyday Carry | Phone Cases, AirPods &amp; Cardholders</title>
+  <meta name="description" content="CAZZY transforms daily essentials into coordinated statement fashion pieces. Shop textured denim, saddle-brown leather, built-in gold mirrors, and detachable charms. Enjoy 20% OFF all phone case models." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Seasonal Promotion">
+    <div class="announcement-track">
+      <span>20% OFF ALL PHONE CASE MODELS — AUTOMATICALLY APPLIED</span>
+      <span class="dot">✦</span>
+      <span>COMPLIMENTARY EUROPEAN BOUTIQUE GIFT BOX ON COORDINATED SETS</span>
+      <span class="dot">✦</span>
+      <span>MIX, MATCH &amp; CARRY TOGETHER — NEW DENIM &amp; SADDLE LEATHER EDITION</span>
+    </div>
+  </div>
+
+  <!-- Minimalist Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav-left" aria-label="Primary categories">
+        <a href="#catalog" data-filter-nav="phone-case">Phone Cases <em class="nav-badge">20% Off</em></a>
+        <a href="#catalog" data-filter-nav="airpods">AirPods Cases</a>
+        <a href="#catalog" data-filter-nav="cardholder">Cardholders</a>
+      </nav>
+
+      <a href="#top" class="brand-logo" aria-label="CAZZY Home">CAZZY</a>
+
+      <nav class="nav-right" aria-label="Editorial navigation">
+        <a href="#craftsmanship">Craftsmanship</a>
+        <a href="#complete-set">Complete the Set</a>
+        <a href="#lookbook">Lookbook</a>
+        <button class="icon-btn search-toggle" id="searchToggleBtn" aria-label="Search collection">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="11" cy="11" r="7.5" />
+            <path d="M20 20L16.5 16.5" stroke-linecap="round" />
+          </svg>
+        </button>
+        <button class="bag-trigger" id="bagTriggerBtn" aria-label="Open shopping bag">
+          <span>Bag</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div class="search-bar-drawer" id="searchDrawer" hidden>
+      <div class="search-bar-inner">
+        <input type="search" id="searchInput" placeholder="Search denim, saddle leather, burgundy, mirror wallet, charms..." aria-label="Search CAZZY products" />
+        <button class="search-clear" id="searchClearBtn" type="button">Clear</button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#catalog" data-filter-nav="all">Shop Full Collection</a>
+      <a href="#catalog" data-filter-nav="phone-case">Phone Cases — 20% Off</a>
+      <a href="#catalog" data-filter-nav="airpods">AirPods Cases</a>
+      <a href="#catalog" data-filter-nav="cardholder">Wallets &amp; Cardholders</a>
+      <a href="#craftsmanship">Signature Craftsmanship</a>
+      <a href="#complete-set">Complete the Set</a>
+      <a href="#lookbook">Editorial Lookbook</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="CAZZY Collection Hero">
+      <div class="hero-media">
+        <img id="heroMainImage" src="assets/originals/orig_38.jpg" alt="CAZZY coordinated luxury phone cases, AirPods cases, and leather cardholders editorial" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-layout">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span>Autumn / Riviera Boutique Edit</span>
+            <span class="hero-discount-pill">20% Off All Phone Cases</span>
+          </div>
+          <h1 class="hero-title">Your Daily Essentials,<br /><em>Elevated to Fashion</em></h1>
+          <p class="hero-subtitle">
+            Textured indigo denim, rich saddle-brown leather, brushed champagne-gold hardware,
+            integrated vanity mirrors, and detachable star &amp; chain charms—crafted to carry as a cohesive set.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary">Shop the Collection</a>
+            <a href="#complete-set" class="btn btn-ghost">Complete the Set</a>
+          </div>
+        </div>
+
+        <!-- Editorial Frame Switcher Card -->
+        <aside class="hero-frame-card" aria-label="Featured Campaign Looks">
+          <div class="hero-frame-preview">
+            <img id="heroInsetImage" src="assets/originals/orig_47.jpg" alt="CAZZY Denim Star Case with Saddle Brown Mirror Cardholder and Gold Charms" />
+            <span class="inset-tag" id="heroInsetTag">Signature Denim Mirror Set</span>
+          </div>
+          <div class="hero-frame-thumbs" id="heroFrameThumbs">
+            <button class="frame-thumb active" data-main="assets/originals/orig_38.jpg" data-inset="assets/originals/orig_47.jpg" data-tag="Signature Denim Mirror Set" aria-label="Look 1: Atelier Bed & Denim Mirror">01</button>
+            <button class="frame-thumb" data-main="assets/originals/orig_44.jpg" data-inset="assets/originals/orig_19.jpg" data-tag="Sage Tartan & Gold Rose" aria-label="Look 2: Sunlit Editorial & Tartan">02</button>
+            <button class="frame-thumb" data-main="assets/originals/orig_02.jpg" data-inset="assets/originals/orig_35.jpg" data-tag="Butter Cream & Saddle Atelier" aria-label="Look 3: Library Staircase Cream">03</button>
+            <button class="frame-thumb" data-main="assets/originals/orig_03.jpg" data-inset="assets/originals/orig_01.jpg" data-tag="Porcelain Toile & Romance" aria-label="Look 4: Riviera Car Mirror Toile">04</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Category Navigation / Trio Showcase -->
+    <section class="section trio-section" id="categories">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker">Three Core Pillars</span>
+          <h2 class="section-title">Curated to Mix, Match &amp; Layer</h2>
+          <p class="section-desc">Each piece shares CAZZY’s architectural gold hardware and tactile palette so you can build an effortless daily uniform.</p>
+        </div>
+
+        <div class="trio-grid">
+          <article class="trio-card" data-category-jump="phone-case">
+            <div class="trio-img-wrap">
+              <img src="assets/originals/orig_21.jpg" alt="CAZZY Blue Denim Star Phone Case with detachable charms" loading="lazy" />
+              <span class="promo-ribbon">20% OFF ALL MODELS</span>
+            </div>
+            <div class="trio-meta">
+              <div>
+                <h3>Phone Cases</h3>
+                <p>Denim, pebbled leather, bouclé tweed &amp; toile prints</p>
+              </div>
+              <span class="trio-arrow">Explore →</span>
+            </div>
+          </article>
+
+          <article class="trio-card" data-category-jump="airpods">
+            <div class="trio-img-wrap">
+              <img src="assets/originals/orig_15.jpg" alt="CAZZY Distressed Blue Denim Star AirPods Case with beaded charm strap" loading="lazy" />
+            </div>
+            <div class="trio-meta">
+              <div>
+                <h3>AirPods Cases</h3>
+                <p>Sculpted mini silhouettes with clasps &amp; hanging charms</p>
+              </div>
+              <span class="trio-arrow">Explore →</span>
+            </div>
+          </article>
+
+          <article class="trio-card" data-category-jump="cardholder">
+            <div class="trio-img-wrap">
+              <img src="assets/originals/orig_05.jpg" alt="CAZZY Saddle Brown Pebbled Leather Mirror Cardholder with gold hardware" loading="lazy" />
+            </div>
+            <div class="trio-meta">
+              <div>
+                <h3>Wallets &amp; Cardholders</h3>
+                <p>MagSafe full-grain leather &amp; integrated gold vanity mirrors</p>
+              </div>
+              <span class="trio-arrow">Explore →</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Craftsmanship Split-Section -->
+    <section class="section craftsmanship-section" id="craftsmanship">
+      <div class="container">
+        <div class="craft-split">
+          <div class="craft-visual-col">
+            <div class="craft-frame">
+              <img id="craftPreviewImg" src="assets/crops/detail_denim_mirror.jpg" alt="CAZZY Denim and Saddle Brown Leather Built-in Gold Mirror craftsmanship detail" />
+              <div class="craft-caption" id="craftCaption">
+                <span>Detail 02 / 04</span>
+                <strong>Integrated Brushed Gold Vanity Mirror</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="craft-copy-col">
+            <span class="section-kicker">The Atelier Standard</span>
+            <h2 class="section-title">Signature Craftsmanship<br />Across Every Piece</h2>
+            <p class="craft-intro">
+              Inspired by sun-drenched European cafés and archival leather goods, CAZZY unites heirloom textures with practical luxury.
+            </p>
+
+            <div class="craft-pillars" id="craftPillars">
+              <button class="craft-pillar" data-img="assets/originals/orig_25.jpg" data-label="Detail 01 / 04" data-title="Washed Denim, Corduroy &amp; Pebbled Calfskin">
+                <div class="pillar-head">
+                  <span class="pillar-num">01</span>
+                  <h3>Denim &amp; Leather Textures</h3>
+                </div>
+                <p>Indigo contrast-stitched denim, ribbed caramel corduroy, heritage tartan tweed, and supple full-grain pebbled leather that patinates gracefully.</p>
+              </button>
+
+              <button class="craft-pillar active" data-img="assets/crops/detail_denim_mirror.jpg" data-label="Detail 02 / 04" data-title="Integrated Brushed Gold Vanity Mirror">
+                <div class="pillar-head">
+                  <span class="pillar-num">02</span>
+                  <h3>Built-in Gold Mirror</h3>
+                </div>
+                <p>Precision-framed champagne gold compact mirrors seamlessly recessed into our MagSafe saddle-brown leather wallets for effortless touch-ups anywhere.</p>
+              </button>
+
+              <button class="craft-pillar" data-img="assets/originals/orig_10.jpg" data-label="Detail 03 / 04" data-title="Brushed Champagne Gold Hardware &amp; Clasps">
+                <div class="pillar-head">
+                  <span class="pillar-num">03</span>
+                  <h3>Matching Gold Hardware</h3>
+                </div>
+                <p>Custom-cast gold camera bezels, sculpted bows, miniature roses, swivel lobster clasps, and crisp foil-stamped CAZZY signatures.</p>
+              </button>
+
+              <button class="craft-pillar" data-img="assets/crops/charms_gold_dish.jpg" data-label="Detail 04 / 04" data-title="Detachable Star, Monogram &amp; Chain Charms">
+                <div class="pillar-head">
+                  <span class="pillar-num">04</span>
+                  <h3>Detachable Star &amp; Chain Charms</h3>
+                </div>
+                <p>Modular star studs, plush leather stars, braided wristlets, beaded drops, and monogram charms clip smoothly between your phone case and AirPods.</p>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Single-Product Catalog -->
+    <section class="section catalog-section" id="catalog">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <span class="section-kicker">Individual Pieces — Dedicated Studio Views</span>
+            <h2 class="section-title">The CAZZY Collection</h2>
+            <p class="section-desc">
+              Every single phone case, AirPods case, and cardholder is photographed individually—with <strong>20% OFF automatically applied to all phone case models</strong>.
+            </p>
+          </div>
+          <div class="promo-callout-box">
+            <span class="callout-badge">LIMITED EVENT</span>
+            <strong>20% OFF ALL PHONE CASES</strong>
+            <small>Prices shown include instant 20% boutique savings</small>
+          </div>
+        </div>
+
+        <!-- Category & Material Filter Controls -->
+        <div class="filter-bar">
+          <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Filter by product category">
+            <button class="cat-tab active" data-category="all">All Pieces <span class="tab-count" id="countAll">0</span></button>
+            <button class="cat-tab" data-category="phone-case">Phone Cases <span class="discount-mini">-20%</span> <span class="tab-count" id="countPhone">0</span></button>
+            <button class="cat-tab" data-category="airpods">AirPods Cases <span class="tab-count" id="countAirpods">0</span></button>
+            <button class="cat-tab" data-category="cardholder">Wallets &amp; Cardholders <span class="tab-count" id="countWallet">0</span></button>
+            <button class="cat-tab" data-category="lifestyle">Charms <span class="tab-count" id="countLifestyle">0</span></button>
+          </div>
+
+          <div class="filter-secondary">
+            <div class="material-pills" id="materialPills">
+              <button class="mat-pill active" data-material="all">All Finishes</button>
+              <button class="mat-pill" data-material="denim">Denim</button>
+              <button class="mat-pill" data-material="leather">Leather</button>
+              <button class="mat-pill" data-material="tweed">Tweed &amp; Corduroy</button>
+              <button class="mat-pill" data-material="floral">Floral &amp; Print</button>
+              <button class="mat-pill" data-material="quilted">Quilted &amp; Knit</button>
+            </div>
+            <div class="catalog-controls-right">
+              <div class="device-bar" aria-label="Default phone model selector">
+                <span class="device-bar-label">Device:</span>
+                <select id="catalogBrandSelect" class="sort-select" aria-label="Phone brand"></select>
+                <select id="catalogModelSelect" class="sort-select" aria-label="Phone model"></select>
+              </div>
+              <select id="sortSelect" class="sort-select" aria-label="Sort products">
+                <option value="featured">Sort: Editorial Curated</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="productGrid"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <p>No pieces match your current filter.</p>
+          <button class="btn btn-secondary" id="resetFiltersBtn" type="button">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Complete the Set" Coordinated Grid -->
+    <section class="section sets-section" id="complete-set">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Coordinated Style Sets</span>
+            <h2 class="section-title">Complete the Set</h2>
+            <p class="section-desc">
+              Signature multi-piece ensembles combining phone cases (with 20% off included), matching AirPods cases, and MagSafe cardholders—styled to carry together.
+            </p>
+          </div>
+          <span class="set-savings-pill">Includes 20% Off Phone Case + Set Packaging</span>
+        </div>
+
+        <div class="sets-grid" id="setsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Editorial Lookbook & Complete Visual Archive -->
+    <section class="section lookbook-section" id="lookbook">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker">Sun-Drenched Campaign</span>
+          <h2 class="section-title">The Editorial Lookbook</h2>
+          <p class="section-desc">
+            Every campaign portrait and tactile flatlay from the CAZZY studio archive. Click any frame to inspect and shop the pieces featured inside.
+          </p>
+        </div>
+
+        <div class="lookbook-masonry" id="lookbookGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">CAZZY</div>
+          <p class="footer-story">
+            Born from a love of sun-drenched European mornings and tactile couture craftsmanship, CAZZY transforms your everyday phone case, AirPods, and cardholder into a coordinated statement of personal style.
+          </p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/cazzy.co?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              <span>Instagram @cazzy.co</span>
+            </a>
+          </div>
+          <div class="footer-contact-info">
+            <p><strong>Email:</strong> <a href="mailto:getcazzy@gmail.com">getcazzy@gmail.com</a></p>
+            <p><strong>Atelier Address:</strong> 1448. Sokak No: 24/A, Alsancak, Konak, İzmir</p>
+          </div>
+        </div>
+
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <h4>Collections</h4>
+            <ul>
+              <li><a href="#catalog" data-filter-nav="phone-case">Phone Cases (20% Off)</a></li>
+              <li><a href="#catalog" data-filter-nav="airpods">AirPods Cases</a></li>
+              <li><a href="#catalog" data-filter-nav="cardholder">Leather Cardholders</a></li>
+              <li><a href="#complete-set">Coordinated Sets</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>The Maison</h4>
+            <ul>
+              <li><a href="#craftsmanship">Denim &amp; Leather Craft</a></li>
+              <li><a href="#craftsmanship">Built-In Gold Mirrors</a></li>
+              <li><a href="#craftsmanship">Detachable Charms</a></li>
+              <li><a href="#lookbook">Editorial Lookbook</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-newsletter">
+          <h4>Join the CAZZY Club</h4>
+          <p>Early access to limited denim drops, custom monogram charm releases, and private atelier invitations.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="Your email address" required aria-label="Email address for CAZZY Club" />
+            <button type="submit">Join</button>
+          </form>
+          <p class="newsletter-status" id="newsletterStatus" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 CAZZY Atelier • 1448. Sokak No: 24/A, Alsancak, İzmir</span>
+        <span>
+          <a href="mailto:getcazzy@gmail.com">getcazzy@gmail.com</a> •
+          <a href="https://www.instagram.com/cazzy.co?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Instagram @cazzy.co</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Quick View Modal -->
+  <div class="modal-backdrop" id="productModalBackdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close product modal">✕</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Lookbook Lightbox Modal -->
+  <div class="modal-backdrop" id="lookbookModalBackdrop" hidden>
+    <div class="modal-dialog lookbook-dialog" role="dialog" aria-modal="true" aria-labelledby="lookbookModalTitle">
+      <button class="modal-close" id="lookbookCloseBtn" aria-label="Close lookbook modal">✕</button>
+      <div class="lookbook-modal-body" id="lookbookModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="bagBackdrop" hidden>
+    <aside class="bag-drawer" role="dialog" aria-modal="true" aria-label="Shopping Bag">
+      <div class="bag-header">
+        <div>
+          <span class="section-kicker">Your Selection</span>
+          <h3>Shopping Bag</h3>
+        </div>
+        <button class="modal-close" id="bagCloseBtn" aria-label="Close shopping bag">✕</button>
+      </div>
+
+      <div class="bag-promo-strip">
+        ✦ 20% Off Phone Case Event automatically applied in your bag
+      </div>
+
+      <div class="bag-items" id="bagItems"></div>
+
+      <!-- Bag Add-On Charm Models Strip -->
+      <div class="bag-charm-drawer-section" id="bagCharmSection">
+        <div class="bag-charm-section-head">
+          <span>Add Standalone Charm Models</span>
+          <small>Click to add to bag</small>
+        </div>
+        <div class="bag-charm-cards" id="bagCharmCards"></div>
+      </div>
+
+      <div class="bag-footer" id="bagFooter">
+        <div class="order-charm-field">
+          <label for="orderCharmLetters">Custom Charm Letters (Write Letters for Your Order)</label>
+          <input type="text" id="orderCharmLetters" maxlength="20" placeholder="Type letters to attach to charms (e.g. E M, A S, K M)" />
+        </div>
+        <label class="gift-toggle">
+          <input type="checkbox" id="giftWrapToggle" checked />
+          <span>Complimentary Ivory &amp; Gold Keepsake Gift Box</span>
+        </label>
+        <div class="bag-summary-rows">
+          <div class="sum-row" id="savingsRow" hidden>
+            <span>20% Phone Case Savings</span>
+            <span class="savings-amt" id="bagSavings">-$0.00</span>
+          </div>
+          <div class="sum-row total">
+            <span>Subtotal</span>
+            <strong id="bagSubtotal">$0.00</strong>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-full" id="checkoutBtn" type="button">Proceed to Boutique Checkout</button>
+        <p class="checkout-feedback" id="checkoutFeedback" hidden></p>
+      </div>
+    </aside>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
